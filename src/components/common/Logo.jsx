@@ -1,6 +1,6 @@
 import "./Logo.css";
 
-function Logo() {
+function Logo({ size = "large" }) {
   // Center point
   const cx = 200;
   const cy = 198;
@@ -31,6 +31,7 @@ function Logo() {
 
   return (
   <svg
+    className={`logo-svg ${size}`}
     viewBox="0 0 400 400"
     width="100"
     height="100"
