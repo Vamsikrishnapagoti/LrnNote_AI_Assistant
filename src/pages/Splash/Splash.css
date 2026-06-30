@@ -1,0 +1,16 @@
+.splash{
+
+    width:100vw;
+    height:100vh;
+
+    background:#060810;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+    position:relative;
+}
